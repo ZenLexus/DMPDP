@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1082987442385",
+    "project_id": "dmpdp-e196b",
+    "storage_bucket": "dmpdp-e196b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1082987442385:android:b8f2c06192fe93210d15f0",
+        "android_client_info": {
+          "package_name": "com.example.dmpdp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARLGQ8avyEnktiahNAsmlLRlBNErE6KKw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
